@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Dim Login and Accounts Settings\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Ρυθμίσεις εισόδου και λογαριασμών"
+msgstr "Login and Accounts Settings"
+
+msgid "Ρυθμίσεις"
+msgstr "Settings"
+
+msgid "Δεν έχετε δικαίωμα να αλλάξετε αυτές τις ρυθμίσεις."
+msgstr "You do not have permission to change these settings."
+
+msgid "Δεν έχετε δικαίωμα πρόσβασης σε αυτήν τη σελίδα."
+msgstr "You do not have permission to access this page."
+
+msgid "Διάρκεια εισόδου χρηστών"
+msgstr "User Login Duration"
+
+msgid "Διάρκεια με την επιλογή \"Να με θυμάσαι\" (σε ημέρες)"
+msgstr "Duration with \"Remember me\" option (in days)"
+
+msgid "Διάρκεια χωρίς την επιλογή \"Να με θυμάσαι\" (σε ώρες)"
+msgstr "Duration without \"Remember me\" option (in hours)"
+
+msgid "Εμφάνιση οθόνης εισόδου"
+msgstr "Login Screen Appearance"
+
+msgid "Χρώμα κουμπιού εισόδου"
+msgstr "Login Button Color"
+
+msgid "Αποθήκευση ρυθμίσεων"
+msgstr "Save Settings"
+
+msgid "Δημιουργία πρόσθετου: Δημήτρης Βαινανίδης"
+msgstr "Plugin created by: Dimitris Vainanidis"
+
+msgid "Λογαριασμοί χρηστών"
+msgstr "User Accounts"
+
+msgid "Στήλη \"Ημερομηνία δημιουργίας\""
+msgstr "\"Registered Date\" Column"
+
+msgid "Προσθήκη στήλης \"Ημερομηνία δημιουργίας\" στη σελίδα των χρηστών"
+msgstr "Add a \"Registered Date\" column to the users page"
+
+msgid "Θα προστεθεί μια νέα στήλη με δυνατότητα ταξινόμησης στη λίστα χρηστών, καθώς και μια επιπλέον σελίδα \"Πρόσφατοι χρήστες\" στο μενού Χρήστες."
+msgstr "This will add a new sortable column to the users list, as well as an extra \"Recent Users\" page in the Users menu."
+
+msgid "Ημερομηνία δημιουργίας"
+msgstr "Registered Date"
+
+msgid "Πρόσφατοι χρήστες"
+msgstr "Recent Users"
+
+msgid "Endpoint χρηστών (REST API)"
+msgstr "Users Endpoint (REST API)"
+
+msgid "Απενεργοποίηση του endpoint χρηστών του REST API - Προτείνεται για λόγους ασφάλειας"
+msgstr "Disable the REST API users endpoint - Recommended for security reasons"
+
+msgid "Για μη συνδεδεμένους χρήστες απενεργοποιούνται τα GET και POST (το endpoint εμφανίζεται ως ανύπαρκτο). Για συνδεδεμένους χρήστες απενεργοποιείται μόνο το POST (δημιουργία χρήστη), ώστε να συνεχίσουν να λειτουργούν οι λειτουργίες του admin που διαβάζουν χρήστες."
+msgstr "For logged-out users, both GET and POST are disabled (the endpoint appears non-existent). For logged-in users, only POST (user creation) is disabled, so that admin features that read users keep working."
