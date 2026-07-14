@@ -30,13 +30,13 @@ msgstr "Duration without \"Remember me\" option (in hours)"
 msgid "Εμφάνιση οθόνης εισόδου"
 msgstr "Login Screen Appearance"
 
-msgid "Χρώμα κουμπιού εισόδου"
-msgstr "Login Button Color"
+msgid "Βασικό χρώμα οθόνης εισόδου"
+msgstr "Default Login Screen Color"
 
 msgid "Αποθήκευση ρυθμίσεων"
 msgstr "Save Settings"
 
-msgid "Δημιουργία πρόσθετου: Δημήτρης Βαινανίδης"
+msgid "Δημιουργία πρόσθετου: Δημήτρης Βαϊνανίδης"
 msgstr "Plugin created by: Dimitris Vainanidis"
 
 msgid "Λογαριασμοί χρηστών"
@@ -65,3 +65,15 @@ msgstr "Disable the REST API users endpoint - Recommended for security reasons"
 
 msgid "Για μη συνδεδεμένους χρήστες απενεργοποιούνται τα GET και POST (το endpoint εμφανίζεται ως ανύπαρκτο). Για συνδεδεμένους χρήστες απενεργοποιείται μόνο το POST (δημιουργία χρήστη), ώστε να συνεχίσουν να λειτουργούν οι λειτουργίες του admin που διαβάζουν χρήστες."
 msgstr "For logged-out users, both GET and POST are disabled (the endpoint appears non-existent). For logged-in users, only POST (user creation) is disabled, so that admin features that read users keep working."
+
+msgid "Ρόλος Site Manager"
+msgstr "Site Manager Role"
+
+msgid "Ενεργοποίηση του ρόλου \"Site Manager\""
+msgstr "Enable the \"Site Manager\" role"
+
+msgid "Ο ρόλος Site Manager έχει όλα τα δικαιώματα του Editor, δικαιώματα διαχείρισης εμφάνισης (edit_theme_options) συν βασικά δικαιώματα διαχείρισης χρηστών (list_users, edit_users, delete_users)."
+msgstr "The Site Manager role has all the capabilities of the Editor, appearance management capability (edit_theme_options), plus basic user management capabilities (list_users, edit_users, delete_users)."
+
+msgid "Δεν είναι δυνατή η απενεργοποίηση του ρόλου \"Site Manager\" επειδή υπάρχουν χρήστες που τον έχουν αυτή τη στιγμή. Αλλάξτε πρώτα τον ρόλο τους και δοκιμάστε ξανά."
+msgstr "The \"Site Manager\" role cannot be disabled because there are currently users assigned to it. Change their role first and try again."

@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Dim Login and Accounts Settings
- * Description: Ρυθμίζει τη διάρκεια εισόδου, τα χρώματα της οθόνης εισόδου, τη στήλη «Ημερομηνία δημιουργίας» χρηστών και το endpoint χρηστών του REST API.
- * Version:     1.0
+ * Description: Προσθέτει στο WordPress ρυθμίσεις σχετικά με τη διαχείριση λογαριασμών χρηστών και την είσοδο στο σύστημα.
+ * Version:     1.1
  * Author:      Dimitris Vainanidis
  * License:     GPL-2.0+
  * Text Domain: dim-login-accounts
@@ -29,3 +29,4 @@ require_once DLAS_PLUGIN_DIR . 'includes/cookie-duration.php';
 require_once DLAS_PLUGIN_DIR . 'includes/login-color.php';
 require_once DLAS_PLUGIN_DIR . 'includes/registered-column.php';
 require_once DLAS_PLUGIN_DIR . 'includes/disable-api-users.php';
+require_once DLAS_PLUGIN_DIR . 'includes/site-manager-role.php';
