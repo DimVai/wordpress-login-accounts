@@ -39,6 +39,10 @@ function dlas_site_manager_role() {
     $capabilities['edit_users']   = true;
     $capabilities['delete_users'] = true;
 
+    // Δικαιώματα import export περιεχομένου
+    $capabilities['import'] = true;
+    $capabilities['export'] = true;
+
     add_role('site_manager', __('Site Manager', 'dim-login-accounts'), $capabilities);
 }
 add_action('init', 'dlas_site_manager_role');
